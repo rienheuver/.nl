@@ -1,6 +1,6 @@
 ---
-import Layout from "../layouts/Layout.astro";
 import "lightgallery/css/lightgallery-bundle.min.css";
+import Layout from "../layouts/Layout.astro";
 ---
 
 <style>
@@ -19,8 +19,9 @@ import "lightgallery/css/lightgallery-bundle.min.css";
 
       <menu>
         <a href="#over-mij">Over mij</a>
+        <a href="#composities">Composities</a>
         <a href="#diensten">Diensten</a>
-        <a href="#media">Foto's & video's</a>
+        <!-- <a href="#media">Foto's & video's</a> -->
         <a href="#contact">Contact</a>
       </menu>
     </div>
@@ -28,13 +29,13 @@ import "lightgallery/css/lightgallery-bundle.min.css";
 
   <section id="it">
     <span>
-      Op zoek naar Rien de ondernemer? Klik <a href="https://groeneotter.nl"
+      Op zoek naar 'Rien de ondernemer'? Klik <a href="https://groeneotter.nl"
         >hier</a
       >
     </span>
   </section>
 
-  <section id="over-mij" aria-hidden="true">
+  <section id="over-mij">
     <img class="logo" src="./logo.svg" alt="Mufasa" />
     <h2>Over mij</h2>
     <em>Nerd by day, musician by night</em>
@@ -130,6 +131,48 @@ import "lightgallery/css/lightgallery-bundle.min.css";
     </div>
   </section>
 
+  <section id="composities">
+    <h2>Composities</h2>
+    <p>
+      Wil je één van deze composities kopen? Stuur me een mailtje op <a
+        href="mailto:muziek@rienheuver.nl">muziek@rienheuver.nl</a
+      >
+    </p>
+
+    <script>
+      import lightGallery from "lightgallery";
+
+      lightGallery(document.querySelector(".compositions-grid")!, {
+        download: false,
+        selector: "img",
+      });
+    </script>
+    <div class="compositions-grid">
+      <div class="card">
+        <h3>Rhythmic Safari</h3>
+        <p>9 - 14 spelers</p>
+        <audio controls>
+          <source src="./media/rhythmic-safari.mp3" />
+        </audio>
+        <img
+          src="./media/rhythmic-safari.png"
+          alt="Voorbeeld bladmuziek Rhythmic Safari"
+        />
+      </div>
+      <div class="card">
+        <h3>In the mirror</h3>
+        <p>Minimaal 6 spelers</p>
+        <audio controls>
+          <source src="./media/in-the-mirror.mp3" />
+        </audio>
+        <img
+          src="./media/in-the-mirror.png"
+          alt="Voorbeeld bladmuziek In the mirror"
+        />
+      </div>
+    </div>
+  </section>
+
   <section id="diensten">
     <h2>Diensten</h2>
     <div class="services-grid">
@@ -204,7 +247,7 @@ import "lightgallery/css/lightgallery-bundle.min.css";
     </div>
   </section>
 
-  <section id="media">
+  <!-- <section id="media">
     <script>
       import lightGallery from "lightgallery";
 
@@ -237,7 +280,7 @@ import "lightgallery/css/lightgallery-bundle.min.css";
         alt="Foto van een concert met Carmina Burana in Duitsland"
       />
     </div>
-  </section>
+  </section> -->
 
   <section id="contact">
     <h2>Contact</h2>

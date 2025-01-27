@@ -118,6 +118,28 @@ menu {
   }
 }
 
+#composities {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--size-5);
+}
+
+.compositions-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-7);
+
+  .card {
+    max-width: 400px;
+    flex: 1;
+
+    img {
+      max-width: 80%;
+    }
+  }
+}
+
 #diensten {
   row-gap: var(--size-8);
 }
